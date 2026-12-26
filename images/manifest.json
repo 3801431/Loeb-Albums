@@ -1,0 +1,11 @@
+{
+    "@context": "http://iiif.io/api/presentation/3/context.json",
+    "id": "https://3801431.github.io/Loeb-Albums/images/manifest.json",
+    "type": "Manifest",
+    "label": {
+        "en": [
+            "All images loaded in 3801431/Loeb-Albums project"
+        ]
+    },
+    "items": []
+}
