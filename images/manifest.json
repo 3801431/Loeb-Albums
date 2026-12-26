@@ -171,6 +171,87 @@
             ]
         },
         {
+            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-p892-b129-f02-003"
+                ]
+            },
+            "height": 4448,
+            "width": 6775,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 212,
+                                                "height": 139
+                                            },
+                                            {
+                                                "width": 424,
+                                                "height": 278
+                                            },
+                                            {
+                                                "width": 847,
+                                                "height": 556
+                                            },
+                                            {
+                                                "width": 1694,
+                                                "height": 1112
+                                            },
+                                            {
+                                                "width": 3388,
+                                                "height": 2224
+                                            },
+                                            {
+                                                "width": 6775,
+                                                "height": 4448
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 6775,
+                                        "@id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 4448,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-004/canvas/",
             "type": "Canvas",
             "label": {
@@ -246,87 +327,6 @@
                                 "format": "image/jpeg"
                             },
                             "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-004/canvas/"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/canvas/",
-            "type": "Canvas",
-            "label": {
-                "none": [
-                    "aa-p892-b129-f02-006"
-                ]
-            },
-            "height": 4688,
-            "width": 6592,
-            "items": [
-                {
-                    "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/annotation/AnnoPage",
-                    "type": "AnnotationPage",
-                    "items": [
-                        {
-                            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/annotation/",
-                            "type": "Annotation",
-                            "motivation": "painting",
-                            "body": {
-                                "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/full/full/0/default.jpg",
-                                "type": "Image",
-                                "service": [
-                                    {
-                                        "tiles": [
-                                            {
-                                                "scaleFactors": [
-                                                    32,
-                                                    16,
-                                                    8,
-                                                    4,
-                                                    2,
-                                                    1
-                                                ],
-                                                "width": 1024,
-                                                "height": 1024
-                                            }
-                                        ],
-                                        "protocol": "http://iiif.io/api/image",
-                                        "sizes": [
-                                            {
-                                                "width": 206,
-                                                "height": 147
-                                            },
-                                            {
-                                                "width": 412,
-                                                "height": 293
-                                            },
-                                            {
-                                                "width": 824,
-                                                "height": 586
-                                            },
-                                            {
-                                                "width": 1648,
-                                                "height": 1172
-                                            },
-                                            {
-                                                "width": 3296,
-                                                "height": 2344
-                                            },
-                                            {
-                                                "width": 6592,
-                                                "height": 4688
-                                            }
-                                        ],
-                                        "profile": "http://iiif.io/api/image/2/level0.json",
-                                        "width": 6592,
-                                        "@id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006",
-                                        "@context": "http://iiif.io/api/image/2/context.json",
-                                        "height": 4688,
-                                        "@type": "ImageService2"
-                                    }
-                                ],
-                                "format": "image/jpeg"
-                            },
-                            "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/canvas/"
                         }
                     ]
                 }
@@ -414,26 +414,26 @@
             ]
         },
         {
-            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/canvas/",
+            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/canvas/",
             "type": "Canvas",
             "label": {
                 "none": [
-                    "aa-p892-b129-f02-003"
+                    "aa-p892-b129-f02-006"
                 ]
             },
-            "height": 4448,
-            "width": 6775,
+            "height": 4688,
+            "width": 6592,
             "items": [
                 {
-                    "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/annotation/AnnoPage",
+                    "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/annotation/AnnoPage",
                     "type": "AnnotationPage",
                     "items": [
                         {
-                            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/annotation/",
+                            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/annotation/",
                             "type": "Annotation",
                             "motivation": "painting",
                             "body": {
-                                "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/full/full/0/default.jpg",
+                                "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/full/full/0/default.jpg",
                                 "type": "Image",
                                 "service": [
                                     {
@@ -454,41 +454,365 @@
                                         "protocol": "http://iiif.io/api/image",
                                         "sizes": [
                                             {
-                                                "width": 212,
-                                                "height": 139
+                                                "width": 206,
+                                                "height": 147
                                             },
                                             {
-                                                "width": 424,
-                                                "height": 278
+                                                "width": 412,
+                                                "height": 293
                                             },
                                             {
-                                                "width": 847,
-                                                "height": 556
+                                                "width": 824,
+                                                "height": 586
                                             },
                                             {
-                                                "width": 1694,
-                                                "height": 1112
+                                                "width": 1648,
+                                                "height": 1172
                                             },
                                             {
-                                                "width": 3388,
-                                                "height": 2224
+                                                "width": 3296,
+                                                "height": 2344
                                             },
                                             {
-                                                "width": 6775,
-                                                "height": 4448
+                                                "width": 6592,
+                                                "height": 4688
                                             }
                                         ],
                                         "profile": "http://iiif.io/api/image/2/level0.json",
-                                        "width": 6775,
-                                        "@id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003",
+                                        "width": 6592,
+                                        "@id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006",
                                         "@context": "http://iiif.io/api/image/2/context.json",
-                                        "height": 4448,
+                                        "height": 4688,
                                         "@type": "ImageService2"
                                     }
                                 ],
                                 "format": "image/jpeg"
                             },
-                            "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-003/canvas/"
+                            "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-006/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-008/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-p892-b129-f02-008"
+                ]
+            },
+            "height": 4645,
+            "width": 6749,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-008/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-008/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-008/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 211,
+                                                "height": 146
+                                            },
+                                            {
+                                                "width": 422,
+                                                "height": 291
+                                            },
+                                            {
+                                                "width": 844,
+                                                "height": 581
+                                            },
+                                            {
+                                                "width": 1688,
+                                                "height": 1162
+                                            },
+                                            {
+                                                "width": 3375,
+                                                "height": 2323
+                                            },
+                                            {
+                                                "width": 6749,
+                                                "height": 4645
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 6749,
+                                        "@id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-008",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 4645,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-008/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-007/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-p892-b129-f02-007"
+                ]
+            },
+            "height": 4688,
+            "width": 6862,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-007/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-007/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-007/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 215,
+                                                "height": 147
+                                            },
+                                            {
+                                                "width": 429,
+                                                "height": 293
+                                            },
+                                            {
+                                                "width": 858,
+                                                "height": 586
+                                            },
+                                            {
+                                                "width": 1716,
+                                                "height": 1172
+                                            },
+                                            {
+                                                "width": 3431,
+                                                "height": 2344
+                                            },
+                                            {
+                                                "width": 6862,
+                                                "height": 4688
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 6862,
+                                        "@id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-007",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 4688,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-007/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-009/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-p892-b129-f02-009"
+                ]
+            },
+            "height": 4645,
+            "width": 6871,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-009/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-009/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-009/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 215,
+                                                "height": 146
+                                            },
+                                            {
+                                                "width": 430,
+                                                "height": 291
+                                            },
+                                            {
+                                                "width": 859,
+                                                "height": 581
+                                            },
+                                            {
+                                                "width": 1718,
+                                                "height": 1162
+                                            },
+                                            {
+                                                "width": 3436,
+                                                "height": 2323
+                                            },
+                                            {
+                                                "width": 6871,
+                                                "height": 4645
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 6871,
+                                        "@id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-009",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 4645,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-009/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-010/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-p892-b129-f02-010"
+                ]
+            },
+            "height": 4645,
+            "width": 6871,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-010/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-010/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-010/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 215,
+                                                "height": 146
+                                            },
+                                            {
+                                                "width": 430,
+                                                "height": 291
+                                            },
+                                            {
+                                                "width": 859,
+                                                "height": 581
+                                            },
+                                            {
+                                                "width": 1718,
+                                                "height": 1162
+                                            },
+                                            {
+                                                "width": 3436,
+                                                "height": 2323
+                                            },
+                                            {
+                                                "width": 6871,
+                                                "height": 4645
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 6871,
+                                        "@id": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-010",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 4645,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-010/canvas/"
                         }
                     ]
                 }
