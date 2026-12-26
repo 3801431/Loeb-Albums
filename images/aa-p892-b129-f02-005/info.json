@@ -1,0 +1,32 @@
+{
+  "tiles" : [ {
+    "scaleFactors" : [ 32, 16, 8, 4, 2, 1 ],
+    "width" : 1024,
+    "height" : 1024
+  } ],
+  "protocol" : "http://iiif.io/api/image",
+  "sizes" : [ {
+    "width" : 201,
+    "height" : 147
+  }, {
+    "width" : 402,
+    "height" : 293
+  }, {
+    "width" : 804,
+    "height" : 586
+  }, {
+    "width" : 1607,
+    "height" : 1172
+  }, {
+    "width" : 3214,
+    "height" : 2344
+  }, {
+    "width" : 6427,
+    "height" : 4688
+  } ],
+  "profile" : "http://iiif.io/api/image/2/level0.json",
+  "width" : 6427,
+  "@id" : "https://3801431.github.io/Loeb-Albums/images/aa-p892-b129-f02-005",
+  "@context" : "http://iiif.io/api/image/2/context.json",
+  "height" : 4688
+}
